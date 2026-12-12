@@ -1,0 +1,8 @@
+opencv-python
+deepface
+tf-keras
+google-genai
+python-dotenv
+pyttsx3
+streamlit
+pandas
